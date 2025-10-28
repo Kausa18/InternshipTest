@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Request Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="form-header">
+            <div class="logo">
+                <div class="logo-circle">TZ</div>
+                <span class="company-name">TZyane InovSolutions</span>
+            </div>
+        </header>
+
+        <h1 class="form-title">Leave Request</h1>
+
+        <form class="leave-form">
+            <!-- Absence Information Section -->
+            <section class="form-section">
+                <h2 class="section-header">Absence Information</h2>
+                
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <label for="employee-name">Employee Name:</label>
+                        <input type="text" id="employee-name" name="employee-name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="location">Location:</label>
+                        <input type="text" id="location" name="location">
+                    </div>
+                    <div class="form-group">
+                        <label for="nrc">NRC:</label>
+                        <input type="text" id="nrc" name="nrc">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group full-width">
+                        <label for="supervisor">Supervisor:</label>
+                        <input type="text" id="supervisor" name="supervisor">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="main-label">Type of Absence Requested:</label>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="sick" name="absence-type" value="sick">
+                            <label for="sick">Sick</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="vacation" name="absence-type" value="vacation">
+                            <label for="vacation">Vacation</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="bereavement" name="absence-type" value="bereavement">
+                            <label for="bereavement">Bereavement</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="time-off" name="absence-type" value="time-off">
+                            <label for="time-off">Time Off Without Pay</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="leave" name="absence-type" value="leave">
+                            <label for="leave">Leave</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="maternity" name="absence-type" value="maternity">
+                            <label for="maternity">Maternity/Paternity</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="other" name="absence-type" value="other">
+                            <label for="other">Other</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date-from">Dates of Absence: From:</label>
+                        <input type="date" id="date-from" name="date-from">
+                    </div>
+                    <div class="form-group">
+                        <label for="date-to">To:</label>
+                        <input type="date" id="date-to" name="date-to">
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="reason">Reason for Absence:</label>
+                    <textarea id="reason" name="reason" rows="3"></textarea>
+                </div>
+
+                <div class="leave-allocation">
+                    <div class="allocation-row">
+                        <span class="allocation-label">Remaining Leave Allocation</span>
+                        <input type="text" class="allocation-input" name="remaining-days">
+                        <span class="allocation-unit">(Working day(s))</span>
+                    </div>
+                    <div class="allocation-row">
+                        <span class="allocation-label">Leave Entitlement</span>
+                        <input type="text" class="allocation-input" name="entitlement-days">
+                        <span class="allocation-unit">(Working day(s))</span>
+                    </div>
+                    <div class="allocation-row">
+                        <span class="allocation-label">Leave Balance</span>
+                        <input type="text" class="allocation-input" name="balance-days">
+                        <span class="allocation-unit">(Working day(s))</span>
+                    </div>
+                </div>
+
+                <p class="notice-text">
+                    All requests for absences, other than sick leave, 5 working days prior to the first day you will be 
+                    absent. Ensure an approved copy is kept by the HR and keep a photocopy.
+                </p>
+            </section>
+
+            <!-- Approval Section -->
+            <section class="approval-section">
+                <h2 class="section-header">Approval</h2>
+                
+                <table class="approval-table">
+                    <thead>
+                        <tr>
+                            <th>Employee</th>
+                            <th>Direct Supervisor</th>
+                            <th>Director</th>
+                            <th>HR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="approval-options">
+                            <td></td>
+                            <td>
+                                <div class="approval-checkbox">
+                                    <input type="checkbox" id="supervisor-approved" name="supervisor-status" value="approved">
+                                    <label for="supervisor-approved">Approved</label>
+                                </div>
+                                <div class="approval-checkbox">
+                                    <input type="checkbox" id="supervisor-rejected" name="supervisor-status" value="rejected">
+                                    <label for="supervisor-rejected">Rejected</label>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="approval-checkbox">
+                                    <input type="checkbox" id="director-approved" name="director-status" value="approved">
+                                    <label for="director-approved">Approved</label>
+                                </div>
+                                <div class="approval-checkbox">
+                                    <input type="checkbox" id="director-rejected" name="director-status" value="rejected">
+                                    <label for="director-rejected">Rejected</label>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="approval-checkbox">
+                                    <input type="checkbox" id="hr-approved" name="hr-status" value="approved">
+                                    <label for="hr-approved">Approved</label>
+                                </div>
+                                <div class="approval-checkbox">
+                                    <input type="checkbox" id="hr-rejected" name="hr-status" value="rejected">
+                                    <label for="hr-rejected">Rejected</label>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="signature-row">
+                            <td>
+                                <div class="signature-field">
+                                    <label>Signature:</label>
+                                    <div class="signature-line"></div>
+                                    <label>Date:</label>
+                                    <input type="date" class="date-input">
+                                </div>
+                            </td>
+                            <td>
+                                <div class="signature-field">
+                                    <label>Signature/Name:</label>
+                                    <div class="signature-line"></div>
+                                    <label>Date:</label>
+                                    <input type="date" class="date-input">
+                                </div>
+                            </td>
+                            <td>
+                                <div class="signature-field">
+                                    <label>Signature/Name:</label>
+                                    <div class="signature-line"></div>
+                                    <label>Date:</label>
+                                    <input type="date" class="date-input">
+                                </div>
+                            </td>
+                            <td>
+                                <div class="signature-field">
+                                    <label>Signature/Name:</label>
+                                    <div class="signature-line"></div>
+                                    <label>Date:</label>
+                                    <input type="date" class="date-input">
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </form>
+
+        <footer class="form-footer">
+            <p>Mukuba Pension House, 2nd Floor</p>
+            <p>5309 Dedan Kimathi Road</p>
+            <p>Lusaka</p>
+        </footer>
+    </div>
+</body>
+</html>
